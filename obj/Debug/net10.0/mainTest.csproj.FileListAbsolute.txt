@@ -1,0 +1,14 @@
+C:\Users\админ\Documents\Prog\CSharp\mainTest\bin\Debug\net10.0\mainTest.exe
+C:\Users\админ\Documents\Prog\CSharp\mainTest\bin\Debug\net10.0\mainTest.deps.json
+C:\Users\админ\Documents\Prog\CSharp\mainTest\bin\Debug\net10.0\mainTest.runtimeconfig.json
+C:\Users\админ\Documents\Prog\CSharp\mainTest\bin\Debug\net10.0\mainTest.dll
+C:\Users\админ\Documents\Prog\CSharp\mainTest\bin\Debug\net10.0\mainTest.pdb
+C:\Users\админ\Documents\Prog\CSharp\mainTest\obj\Debug\net10.0\mainTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\админ\Documents\Prog\CSharp\mainTest\obj\Debug\net10.0\mainTest.AssemblyInfoInputs.cache
+C:\Users\админ\Documents\Prog\CSharp\mainTest\obj\Debug\net10.0\mainTest.AssemblyInfo.cs
+C:\Users\админ\Documents\Prog\CSharp\mainTest\obj\Debug\net10.0\mainTest.csproj.CoreCompileInputs.cache
+C:\Users\админ\Documents\Prog\CSharp\mainTest\obj\Debug\net10.0\mainTest.dll
+C:\Users\админ\Documents\Prog\CSharp\mainTest\obj\Debug\net10.0\refint\mainTest.dll
+C:\Users\админ\Documents\Prog\CSharp\mainTest\obj\Debug\net10.0\mainTest.pdb
+C:\Users\админ\Documents\Prog\CSharp\mainTest\obj\Debug\net10.0\mainTest.genruntimeconfig.cache
+C:\Users\админ\Documents\Prog\CSharp\mainTest\obj\Debug\net10.0\ref\mainTest.dll
